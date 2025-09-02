@@ -1,0 +1,6 @@
+version: '3'
+services:
+  task_management:
+    image: ittimfn/task_management_front:latest
+    ports:
+      - "80:80"
